@@ -1,0 +1,8 @@
+{
+  "name": "JuraTranslate AI",
+  "description": "Plataforma de tradução juramentada com IA e aprovação profissional digital.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
